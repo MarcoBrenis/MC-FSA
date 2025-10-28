@@ -1,0 +1,37 @@
+import matplotlib.pyplot as plt
+import librosa, librosa.display
+
+def plot_mel_with_segments(y, sr, segments, shade=True):
+    fig, ax = plt.subplots(figsize=(14, 4))
+    S = librosa.feature.melspectrogram(y=y, sr=sr, n_mels=128, fmax=min(8000, sr/2))
+    Sdb = librosa.power_to_db(S, ref=np.max)
+    img = librosa.display.specshow(Sdb, sr=sr, x_axis='time', y_axis='mel', ax=ax)
+
+    # Colores por etiqueta (estables)
+    import matplotlib.cm as cm
+    import matplotlib.colors as mcolors
+    labels_unique = sorted({s["label"] for s in segments})
+    cmap = cm.get_cmap("tab20", max(1, len(labels_unique)))
+    color_of = {lab: cmap(i) for i, lab in enumerate(labels_unique)}
+
+    for seg in segments:
+        c = color_of.get(seg["label"])
+        if shade:
+            ax.axvspan(seg["start"], seg["end"], alpha=0.15, color=c, linewidth=0)
+        # líneas de inicio/fin
+        ax.axvline(seg["start"], linestyle="--", linewidth=1, color=c, alpha=0.8)
+        ax.axvline(seg["end"], linestyle=":", linewidth=0.8, color=c, alpha=0.6)
+
+        # etiqueta arriba del panel
+        t = 0.5 * (seg["start"] + seg["end"])
+        y_top = ax.get_ylim()[1]
+        ax.text(t, y_top * 0.97, seg["label"], ha="center", va="top", fontsize=9,
+                bbox=dict(boxstyle="round,pad=0.2", alpha=0.25, facecolor="white"))
+
+    cbar = plt.colorbar(img, ax=ax, format="%+2.0f dB")
+    ax.set_title("Mel-espectrograma + segmentos")
+    plt.tight_layout()
+    plt.show()
+
+# Llama a la función:
+plot_mel_with_segments(y, sr, segments, shade=True)

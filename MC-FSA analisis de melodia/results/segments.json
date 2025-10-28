@@ -1,0 +1,1723 @@
+{
+  "audio_path": "1.mp3",
+  "sample_rate": 48000,
+  "duration": 244.968,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.179591836734694,
+      "label": "transicion",
+      "confidence": 0.9999999999999982
+    },
+    {
+      "start": 4.179591836734694,
+      "end": 4.342131519274377,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 4.342131519274377,
+      "end": 5.340589569160998,
+      "label": "afirmacion",
+      "confidence": 0.3337214369439975
+    },
+    {
+      "start": 5.340589569160998,
+      "end": 5.6656689342403626,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 5.6656689342403626,
+      "end": 5.851428571428571,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 5.851428571428571,
+      "end": 6.594467120181406,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 6.594467120181406,
+      "end": 7.523265306122449,
+      "label": "desarrollo",
+      "confidence": 0.9519818033534588
+    },
+    {
+      "start": 7.523265306122449,
+      "end": 7.732244897959184,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 7.732244897959184,
+      "end": 8.150204081632653,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 8.150204081632653,
+      "end": 9.125442176870749,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 9.125442176870749,
+      "end": 9.613061224489796,
+      "label": "afirmacion",
+      "confidence": 0.9756824844058232
+    },
+    {
+      "start": 9.613061224489796,
+      "end": 10.054240362811791,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 10.054240362811791,
+      "end": 10.448979591836734,
+      "label": "respuesta",
+      "confidence": 0.4296342192918524
+    },
+    {
+      "start": 10.448979591836734,
+      "end": 10.611519274376418,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 10.611519274376418,
+      "end": 10.866938775510205,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 10.866938775510205,
+      "end": 11.00625850340136,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 11.00625850340136,
+      "end": 11.470657596371883,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 11.470657596371883,
+      "end": 11.981496598639456,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 11.981496598639456,
+      "end": 12.329795918367347,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 12.329795918367347,
+      "end": 12.979954648526077,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 12.979954648526077,
+      "end": 13.281814058956916,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 13.281814058956916,
+      "end": 13.444353741496599,
+      "label": "afirmacion",
+      "confidence": 0.2822279980437886
+    },
+    {
+      "start": 13.444353741496599,
+      "end": 14.210612244897959,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 14.210612244897959,
+      "end": 14.837551020408164,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 14.837551020408164,
+      "end": 15.185850340136055,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 15.185850340136055,
+      "end": 15.394829931972788,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 15.394829931972788,
+      "end": 15.789569160997733,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 15.789569160997733,
+      "end": 16.27718820861678,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 16.27718820861678,
+      "end": 16.764807256235827,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 16.764807256235827,
+      "end": 17.08988662131519,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 17.08988662131519,
+      "end": 17.740045351473924,
+      "label": "afirmacion",
+      "confidence": 1.0
+    },
+    {
+      "start": 17.740045351473924,
+      "end": 18.204444444444444,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 18.204444444444444,
+      "end": 19.9459410430839,
+      "label": "desarrollo",
+      "confidence": 0.586586876467416
+    },
+    {
+      "start": 19.9459410430839,
+      "end": 20.108480725623583,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 20.108480725623583,
+      "end": 20.433560090702947,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 20.433560090702947,
+      "end": 20.897959183673468,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 20.897959183673468,
+      "end": 21.524897959183672,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 21.524897959183672,
+      "end": 21.849977324263037,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 21.849977324263037,
+      "end": 21.989297052154196,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 21.989297052154196,
+      "end": 22.801995464852606,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 22.801995464852606,
+      "end": 22.96453514739229,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 22.96453514739229,
+      "end": 23.336054421768708,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 23.336054421768708,
+      "end": 25.33297052154195,
+      "label": "afirmacion",
+      "confidence": 0.001963593110211659
+    },
+    {
+      "start": 25.33297052154195,
+      "end": 26.63328798185941,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 26.63328798185941,
+      "end": 27.562086167800455,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 27.562086167800455,
+      "end": 27.724625850340136,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 27.724625850340136,
+      "end": 28.189024943310656,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 28.189024943310656,
+      "end": 28.490884353741496,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 28.490884353741496,
+      "end": 28.676643990929705,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 28.676643990929705,
+      "end": 29.00172335600907,
+      "label": "desarrollo",
+      "confidence": 0.4309093413063646
+    },
+    {
+      "start": 29.00172335600907,
+      "end": 29.466122448979593,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 29.466122448979593,
+      "end": 29.6518820861678,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 29.6518820861678,
+      "end": 30.603900226757368,
+      "label": "afirmacion",
+      "confidence": 0.9053129552561013
+    },
+    {
+      "start": 30.603900226757368,
+      "end": 33.924353741496596,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 33.924353741496596,
+      "end": 34.17977324263038,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 34.17977324263038,
+      "end": 34.38875283446712,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 34.38875283446712,
+      "end": 36.10702947845805,
+      "label": "pregunta",
+      "confidence": 0.5137937022312314
+    },
+    {
+      "start": 36.10702947845805,
+      "end": 36.31600907029478,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 36.31600907029478,
+      "end": 37.268027210884355,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 37.268027210884355,
+      "end": 37.73242630385487,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 37.73242630385487,
+      "end": 38.01106575963719,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 38.01106575963719,
+      "end": 38.196825396825396,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 38.196825396825396,
+      "end": 38.638004535147395,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 38.638004535147395,
+      "end": 39.14884353741497,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 39.14884353741497,
+      "end": 39.63646258503401,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 39.63646258503401,
+      "end": 39.938321995464854,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 39.938321995464854,
+      "end": 40.07764172335601,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 40.07764172335601,
+      "end": 40.542040816326534,
+      "label": "transicion",
+      "confidence": 0.6867903991464073
+    },
+    {
+      "start": 40.542040816326534,
+      "end": 41.05287981859411,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 41.05287981859411,
+      "end": 42.81759637188209,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 42.81759637188209,
+      "end": 43.281995464852606,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 43.281995464852606,
+      "end": 44.698412698412696,
+      "label": "desarrollo",
+      "confidence": 0.29941721951564615
+    },
+    {
+      "start": 44.698412698412696,
+      "end": 45.65043083900227,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 45.65043083900227,
+      "end": 46.11482993197279,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 46.11482993197279,
+      "end": 46.64888888888889,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 46.64888888888889,
+      "end": 47.57768707482993,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 47.57768707482993,
+      "end": 48.18140589569161,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 48.18140589569161,
+      "end": 49.621043083900226,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 49.621043083900226,
+      "end": 50.41052154195011,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 50.41052154195011,
+      "end": 50.54984126984127,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 50.54984126984127,
+      "end": 51.33931972789116,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 51.33931972789116,
+      "end": 52.291337868480724,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 52.291337868480724,
+      "end": 52.453877551020405,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 52.453877551020405,
+      "end": 53.2433560090703,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 53.2433560090703,
+      "end": 53.45233560090703,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 53.45233560090703,
+      "end": 53.777414965986395,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 53.777414965986395,
+      "end": 55.193832199546485,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 55.193832199546485,
+      "end": 57.09786848072562,
+      "label": "respuesta",
+      "confidence": 0.32112828159740037
+    },
+    {
+      "start": 57.09786848072562,
+      "end": 57.30684807256236,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 57.30684807256236,
+      "end": 60.69696145124716,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 60.69696145124716,
+      "end": 65.92145124716554,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 65.92145124716554,
+      "end": 67.0592290249433,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 67.0592290249433,
+      "end": 67.57006802721088,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 67.57006802721088,
+      "end": 67.75582766439909,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 67.75582766439909,
+      "end": 68.49886621315193,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 68.49886621315193,
+      "end": 71.35492063492063,
+      "label": "respuesta",
+      "confidence": 0.1821397467059468
+    },
+    {
+      "start": 71.35492063492063,
+      "end": 71.54068027210884,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 71.54068027210884,
+      "end": 71.81931972789116,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 71.81931972789116,
+      "end": 72.26049886621315,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 72.26049886621315,
+      "end": 72.9338775510204,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 72.9338775510204,
+      "end": 76.60263038548753,
+      "label": "respuesta",
+      "confidence": 0.5251681921142278
+    },
+    {
+      "start": 76.60263038548753,
+      "end": 77.29922902494332,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 77.29922902494332,
+      "end": 77.53142857142858,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 77.53142857142858,
+      "end": 78.06548752834468,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 78.06548752834468,
+      "end": 78.48344671201814,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 78.48344671201814,
+      "end": 83.77759637188208,
+      "label": "respuesta",
+      "confidence": 0.525213111102101
+    },
+    {
+      "start": 83.77759637188208,
+      "end": 84.24199546485261,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 84.24199546485261,
+      "end": 84.72961451247166,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 84.72961451247166,
+      "end": 84.91537414965987,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 84.91537414965987,
+      "end": 85.17079365079366,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 85.17079365079366,
+      "end": 85.6584126984127,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 85.6584126984127,
+      "end": 86.26213151927438,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 86.26213151927438,
+      "end": 86.63365079365079,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 86.63365079365079,
+      "end": 88.46802721088436,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 88.46802721088436,
+      "end": 89.46648526077098,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 89.46648526077098,
+      "end": 94.8302947845805,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 94.8302947845805,
+      "end": 95.64299319727891,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 95.64299319727891,
+      "end": 96.10739229024944,
+      "label": "desarrollo",
+      "confidence": 0.6867903991463856
+    },
+    {
+      "start": 96.10739229024944,
+      "end": 97.10585034013606,
+      "label": "desarrollo",
+      "confidence": 0.5678193104501468
+    },
+    {
+      "start": 97.10585034013606,
+      "end": 97.2451700680272,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 97.2451700680272,
+      "end": 98.98666666666666,
+      "label": "desarrollo",
+      "confidence": 0.7654656679322727
+    },
+    {
+      "start": 98.98666666666666,
+      "end": 99.12598639455783,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 99.12598639455783,
+      "end": 99.45106575963719,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 99.45106575963719,
+      "end": 100.12444444444445,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 100.12444444444445,
+      "end": 100.42630385487529,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 100.42630385487529,
+      "end": 100.93714285714286,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 100.93714285714286,
+      "end": 101.49442176870748,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 101.49442176870748,
+      "end": 102.44643990929706,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 102.44643990929706,
+      "end": 104.37369614512471,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 104.37369614512471,
+      "end": 104.69877551020409,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 104.69877551020409,
+      "end": 104.88453514739228,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 104.88453514739228,
+      "end": 105.65079365079364,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 105.65079365079364,
+      "end": 105.83655328798186,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 105.83655328798186,
+      "end": 106.1384126984127,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 106.1384126984127,
+      "end": 106.78857142857143,
+      "label": "respuesta",
+      "confidence": 0.7623927165938873
+    },
+    {
+      "start": 106.78857142857143,
+      "end": 107.740589569161,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 107.740589569161,
+      "end": 108.18176870748299,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 108.18176870748299,
+      "end": 108.53006802721089,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 108.53006802721089,
+      "end": 109.08734693877551,
+      "label": "afirmacion",
+      "confidence": 0.5362088602746347
+    },
+    {
+      "start": 109.08734693877551,
+      "end": 109.59818594104308,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 109.59818594104308,
+      "end": 110.13224489795918,
+      "label": "pregunta",
+      "confidence": 0.9881411582285055
+    },
+    {
+      "start": 110.13224489795918,
+      "end": 110.34122448979592,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 110.34122448979592,
+      "end": 110.52698412698413,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 110.52698412698413,
+      "end": 111.36290249433107,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 111.36290249433107,
+      "end": 112.29170068027211,
+      "label": "desarrollo",
+      "confidence": 0.3397497961101983
+    },
+    {
+      "start": 112.29170068027211,
+      "end": 113.2669387755102,
+      "label": "desarrollo",
+      "confidence": 0.5865928095046835
+    },
+    {
+      "start": 113.2669387755102,
+      "end": 113.87065759637188,
+      "label": "respuesta",
+      "confidence": 0.6319117938685652
+    },
+    {
+      "start": 113.87065759637188,
+      "end": 114.19573696145125,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 114.19573696145125,
+      "end": 114.40471655328798,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 114.40471655328798,
+      "end": 116.58739229024944,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 116.58739229024944,
+      "end": 116.74993197278911,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 116.74993197278911,
+      "end": 118.9558276643991,
+      "label": "desarrollo",
+      "confidence": 0.1258214673953384
+    },
+    {
+      "start": 118.9558276643991,
+      "end": 119.14158730158731,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 119.14158730158731,
+      "end": 120.88308390022675,
+      "label": "pregunta",
+      "confidence": 0.8274011002815369
+    },
+    {
+      "start": 120.88308390022675,
+      "end": 121.8118820861678,
+      "label": "desarrollo",
+      "confidence": 0.725395937927652
+    },
+    {
+      "start": 121.8118820861678,
+      "end": 122.02086167800454,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 122.02086167800454,
+      "end": 122.29950113378685,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 122.29950113378685,
+      "end": 125.31809523809524,
+      "label": "respuesta",
+      "confidence": 0.4178126884898269
+    },
+    {
+      "start": 125.31809523809524,
+      "end": 125.66639455782312,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 125.66639455782312,
+      "end": 126.15401360544217,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 126.15401360544217,
+      "end": 127.24535147392291,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 127.24535147392291,
+      "end": 127.82585034013606,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 127.82585034013606,
+      "end": 135.62775510204082,
+      "label": "afirmacion",
+      "confidence": 0.8513714988261727
+    },
+    {
+      "start": 135.62775510204082,
+      "end": 136.88163265306122,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 136.88163265306122,
+      "end": 137.1138321995465,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 137.1138321995465,
+      "end": 137.4853514739229,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 137.4853514739229,
+      "end": 139.92344671201815,
+      "label": "respuesta",
+      "confidence": 0.15748534642059875
+    },
+    {
+      "start": 139.92344671201815,
+      "end": 141.82748299319726,
+      "label": "desarrollo",
+      "confidence": 0.9443162478646943
+    },
+    {
+      "start": 141.82748299319726,
+      "end": 141.96680272108844,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 141.96680272108844,
+      "end": 143.40643990929706,
+      "label": "desarrollo",
+      "confidence": 0.20325653930348764
+    },
+    {
+      "start": 143.40643990929706,
+      "end": 144.21913832199547,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 144.21913832199547,
+      "end": 144.40489795918367,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 144.40489795918367,
+      "end": 146.14639455782313,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 146.14639455782313,
+      "end": 147.5628117913832,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 147.5628117913832,
+      "end": 149.95446712018142,
+      "label": "desarrollo",
+      "confidence": 0.724385659635141
+    },
+    {
+      "start": 149.95446712018142,
+      "end": 150.90648526077098,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 150.90648526077098,
+      "end": 152.4622222222222,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 152.4622222222222,
+      "end": 154.2269387755102,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 154.2269387755102,
+      "end": 154.3894784580499,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 154.3894784580499,
+      "end": 154.73777777777778,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 154.73777777777778,
+      "end": 155.2021768707483,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 155.2021768707483,
+      "end": 156.13097505668935,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 156.13097505668935,
+      "end": 157.1526530612245,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 157.1526530612245,
+      "end": 157.61705215419502,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 157.61705215419502,
+      "end": 158.058231292517,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 158.058231292517,
+      "end": 158.68517006802722,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 158.68517006802722,
+      "end": 159.4746485260771,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 159.4746485260771,
+      "end": 159.61396825396827,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 159.61396825396827,
+      "end": 161.03038548752835,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 161.03038548752835,
+      "end": 161.37868480725623,
+      "label": "transicion",
+      "confidence": 0.9999999999997914
+    },
+    {
+      "start": 161.37868480725623,
+      "end": 161.84308390022676,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 161.84308390022676,
+      "end": 162.47002267573697,
+      "label": "afirmacion",
+      "confidence": 0.5945590005372573
+    },
+    {
+      "start": 162.47002267573697,
+      "end": 162.74866213151927,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 162.74866213151927,
+      "end": 163.37560090702948,
+      "label": "respuesta",
+      "confidence": 0.6157739365556093
+    },
+    {
+      "start": 163.37560090702948,
+      "end": 164.39727891156463,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 164.39727891156463,
+      "end": 164.6526984126984,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 164.6526984126984,
+      "end": 165.18675736961453,
+      "label": "desarrollo",
+      "confidence": 0.3321599633974517
+    },
+    {
+      "start": 165.18675736961453,
+      "end": 165.8136961451247,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 165.8136961451247,
+      "end": 166.23165532879818,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 166.23165532879818,
+      "end": 168.06603174603174,
+      "label": "respuesta",
+      "confidence": 0.476965296464923
+    },
+    {
+      "start": 168.06603174603174,
+      "end": 168.53043083900226,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 168.53043083900226,
+      "end": 169.4592290249433,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 169.4592290249433,
+      "end": 170.10938775510203,
+      "label": "afirmacion",
+      "confidence": 0.053813853579263826
+    },
+    {
+      "start": 170.10938775510203,
+      "end": 170.38802721088436,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 170.38802721088436,
+      "end": 170.57378684807256,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 170.57378684807256,
+      "end": 172.40816326530611,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 172.40816326530611,
+      "end": 173.31374149659865,
+      "label": "pregunta",
+      "confidence": 0.0005058539366615822
+    },
+    {
+      "start": 173.31374149659865,
+      "end": 174.28897959183672,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 174.28897959183672,
+      "end": 175.65895691609978,
+      "label": "pregunta",
+      "confidence": 0.12008611485693965
+    },
+    {
+      "start": 175.65895691609978,
+      "end": 176.00725623582767,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 176.00725623582767,
+      "end": 177.51655328798185,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 177.51655328798185,
+      "end": 178.538231292517,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 178.538231292517,
+      "end": 179.420589569161,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 179.420589569161,
+      "end": 179.65278911564627,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 179.65278911564627,
+      "end": 180.55836734693878,
+      "label": "afirmacion",
+      "confidence": 0.8107936842874064
+    },
+    {
+      "start": 180.55836734693878,
+      "end": 182.9732426303855,
+      "label": "afirmacion",
+      "confidence": 0.9638658424061953
+    },
+    {
+      "start": 182.9732426303855,
+      "end": 183.29832199546485,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 183.29832199546485,
+      "end": 183.90204081632652,
+      "label": "afirmacion",
+      "confidence": 0.8036862900633684
+    },
+    {
+      "start": 183.90204081632652,
+      "end": 184.36643990929704,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 184.36643990929704,
+      "end": 186.13115646258504,
+      "label": "transicion",
+      "confidence": 0.816396193831651
+    },
+    {
+      "start": 186.13115646258504,
+      "end": 187.57079365079366,
+      "label": "pregunta",
+      "confidence": 0.1546746209683223
+    },
+    {
+      "start": 187.57079365079366,
+      "end": 188.49959183673468,
+      "label": "desarrollo",
+      "confidence": 0.1331715126204044
+    },
+    {
+      "start": 188.49959183673468,
+      "end": 188.6853514739229,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 188.6853514739229,
+      "end": 189.17297052154194,
+      "label": "transicion",
+      "confidence": 0.005413612196639828
+    },
+    {
+      "start": 189.17297052154194,
+      "end": 189.45160997732427,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 189.45160997732427,
+      "end": 190.12498866213153,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 190.12498866213153,
+      "end": 190.61260770975056,
+      "label": "afirmacion",
+      "confidence": 0.5827114324031152
+    },
+    {
+      "start": 190.61260770975056,
+      "end": 190.8912471655329,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 190.8912471655329,
+      "end": 191.10022675736963,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 191.10022675736963,
+      "end": 192.35410430839002,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 192.35410430839002,
+      "end": 192.91138321995464,
+      "label": "afirmacion",
+      "confidence": 0.927118535185959
+    },
+    {
+      "start": 192.91138321995464,
+      "end": 193.28290249433107,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 193.28290249433107,
+      "end": 193.44544217687076,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 193.44544217687076,
+      "end": 193.7473015873016,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 193.7473015873016,
+      "end": 196.11573696145123,
+      "label": "respuesta",
+      "confidence": 0.8214004911884012
+    },
+    {
+      "start": 196.11573696145123,
+      "end": 196.27827664399092,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 196.27827664399092,
+      "end": 196.76589569160998,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 196.76589569160998,
+      "end": 197.2302947845805,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 197.2302947845805,
+      "end": 198.22875283446712,
+      "label": "desarrollo",
+      "confidence": 0.33018063073282244
+    },
+    {
+      "start": 198.22875283446712,
+      "end": 198.62349206349205,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 198.62349206349205,
+      "end": 199.9934693877551,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 199.9934693877551,
+      "end": 200.13278911564626,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 200.13278911564626,
+      "end": 200.41142857142856,
+      "label": "pregunta",
+      "confidence": 0.6213949879796792
+    },
+    {
+      "start": 200.41142857142856,
+      "end": 201.17768707482992,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 201.17768707482992,
+      "end": 201.36344671201815,
+      "label": "desarrollo",
+      "confidence": 0.28222799804505394
+    },
+    {
+      "start": 201.36344671201815,
+      "end": 201.99038548752836,
+      "label": "desarrollo",
+      "confidence": 0.21740458243224192
+    },
+    {
+      "start": 201.99038548752836,
+      "end": 203.3835827664399,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 203.3835827664399,
+      "end": 204.21950113378685,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 204.21950113378685,
+      "end": 205.35727891156463,
+      "label": "desarrollo",
+      "confidence": 0.9528493590071904
+    },
+    {
+      "start": 205.35727891156463,
+      "end": 205.68235827664398,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 205.68235827664398,
+      "end": 205.8681179138322,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 205.8681179138322,
+      "end": 206.123537414966,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 206.123537414966,
+      "end": 209.11891156462585,
+      "label": "afirmacion",
+      "confidence": 0.9192845883228558
+    },
+    {
+      "start": 209.11891156462585,
+      "end": 209.51365079365078,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 209.51365079365078,
+      "end": 210.41922902494332,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 210.41922902494332,
+      "end": 213.48426303854876,
+      "label": "desarrollo",
+      "confidence": 0.881636928417201
+    },
+    {
+      "start": 213.48426303854876,
+      "end": 213.76290249433106,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 213.76290249433106,
+      "end": 214.73814058956916,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 214.73814058956916,
+      "end": 215.22575963718822,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 215.22575963718822,
+      "end": 215.69015873015874,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 215.69015873015874,
+      "end": 216.15455782312924,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 216.15455782312924,
+      "end": 216.29387755102042,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 216.29387755102042,
+      "end": 216.7350566893424,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 216.7350566893424,
+      "end": 217.10657596371883,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 217.10657596371883,
+      "end": 219.17315192743763,
+      "label": "afirmacion",
+      "confidence": 0.9457261916288083
+    },
+    {
+      "start": 219.17315192743763,
+      "end": 219.63755102040815,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 219.63755102040815,
+      "end": 221.33260770975056,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 221.33260770975056,
+      "end": 221.95954648526077,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 221.95954648526077,
+      "end": 222.81868480725623,
+      "label": "respuesta",
+      "confidence": 0.3110519749252144
+    },
+    {
+      "start": 222.81868480725623,
+      "end": 225.2103401360544,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 225.2103401360544,
+      "end": 225.67473922902494,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 225.67473922902494,
+      "end": 229.4595918367347,
+      "label": "afirmacion",
+      "confidence": 0.9762151919148616
+    },
+    {
+      "start": 229.4595918367347,
+      "end": 232.0370068027211,
+      "label": "transicion",
+      "confidence": 0.19785600468191178
+    },
+    {
+      "start": 232.0370068027211,
+      "end": 232.52462585034013,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 232.52462585034013,
+      "end": 233.08190476190475,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 233.08190476190475,
+      "end": 233.45342403628118,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 233.45342403628118,
+      "end": 233.59274376417233,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 233.59274376417233,
+      "end": 233.755283446712,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 233.755283446712,
+      "end": 235.21814058956917,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 235.21814058956917,
+      "end": 235.45034013605442,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 235.45034013605442,
+      "end": 235.82185941043085,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 235.82185941043085,
+      "end": 236.4952380952381,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 236.4952380952381,
+      "end": 236.9364172335601,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 236.9364172335601,
+      "end": 237.16861678004534,
+      "label": "pregunta",
+      "confidence": 0.0
+    },
+    {
+      "start": 237.16861678004534,
+      "end": 242.11446712018142,
+      "label": "respuesta",
+      "confidence": 0.0
+    },
+    {
+      "start": 242.11446712018142,
+      "end": 244.94730158730158,
+      "label": "respuesta",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+# --- Importación de librerías ---
+# Se importan las herramientas necesarias para el análisis y la visualización.
+import soundfile as sf  # Para leer archivos de audio.
+import librosa, librosa.display  # Para el análisis de audio y la visualización de espectrogramas.
+import matplotlib.pyplot as plt  # Para crear gráficos.
+import numpy as np  # Para operaciones numéricas, especialmente con arrays.
+
+# Se importa la clase principal del paquete de análisis.
+from src.melody_analysis import MelodyAnalyzer
+
+# --- Análisis de la Melodía ---
+# Se define la ruta al archivo de audio que se quiere analizar.
+audio_path = "1.mp3"
+# Se crea una instancia del analizador de melodías.
+analyzer = MelodyAnalyzer()
+# Se llama al método para analizar el archivo, que devuelve un objeto con los resultados.
+resultado = analyzer.analyze_file(audio_path)
+
+# Se imprime en la consola un resumen de los segmentos detectados.
+print("Segmentos detectados:")
+# Se itera sobre cada segmento en los resultados.
+for s in resultado.segments:
+    # Se imprime la etiqueta (ej. "pregunta", "respuesta"), la hora de inicio y la de final.
+    print(f"{s.label:>12} | {s.segment.start_time:7.3f} → {s.segment.end_time:7.3f} s")
+
+# --- Visualización del Mel-espectrograma ---
+# Se carga el archivo de audio usando soundfile para obtener la señal (y) y la frecuencia de muestreo (sr).
+y, sr = sf.read(audio_path)
+# Si el audio es estéreo (tiene más de un canal), se convierte a mono promediando los canales.
+if y.ndim > 1:
+    y = np.mean(y, axis=1)
+
+# Se calcula el Mel-espectrograma, una representación visual de las frecuencias de la señal a lo largo del tiempo.
+S = librosa.feature.melspectrogram(y=y, sr=sr, n_mels=128, fmax=8000)
+# Se convierte la potencia del espectrograma a decibelios (dB) para una mejor visualización.
+Sdb = librosa.power_to_db(S, ref=np.max)
+
+# --- Creación del Gráfico ---
+# Se crea una figura para el gráfico con un tamaño específico.
+plt.figure(figsize=(14,4))
+# Se muestra el espectrograma en el gráfico, con el tiempo en el eje X y la frecuencia (en escala Mel) en el eje Y.
+librosa.display.specshow(Sdb, sr=sr, x_axis='time', y_axis='mel')
+# Se añade un título al gráfico.
+plt.title("Mel-espectrograma")
+
+# Se ajusta el diseño para que todo encaje bien.
+plt.tight_layout()
+# Se muestra el gráfico en una ventana.
+plt.show()
+
+from pathlib import Path
+import json
+
+def extract_segments(resultado):
+    """Normaliza la salida del analizador a una lista de dicts: {start, end, label, confidence}."""
+    segs_raw = None
+    if hasattr(resultado, "segments"):
+        segs_raw = resultado.segments
+    elif isinstance(resultado, dict) and "segments" in resultado:
+        segs_raw = resultado["segments"]
+    else:
+        return []
+
+    segs = []
+    for s in segs_raw:
+        # tolerante a objeto o dict
+        label = getattr(s, "label", None) if not isinstance(s, dict) else s.get("label")
+        seg = getattr(s, "segment", None) if not isinstance(s, dict) else s.get("segment")
+        st = getattr(seg, "start_time", None) if hasattr(seg, "start_time") else (seg.get("start_time") if isinstance(seg, dict) else None)
+        et = getattr(seg, "end_time", None) if hasattr(seg, "end_time") else (seg.get("end_time") if isinstance(seg, dict) else None)
+        conf = getattr(s, "confidence", None) if not isinstance(s, dict) else s.get("confidence")
+        if st is not None and et is not None:
+            segs.append({"start": float(st), "end": float(et), "label": label or "UNK", "confidence": (float(conf) if conf is not None else None)})
+    segs.sort(key=lambda d: d["start"])
+    return segs
+
+# ---- EXTRAER + GUARDAR ----
+segments = extract_segments(resultado)
+
+# si ya cargaste el audio con soundfile/librosa:
+# y, sr = sf.read(str(audio_path)); ... (convierte a mono si hace falta)
+duration = len(y) / sr
+
+out = {
+    "audio_path": str(audio_path),
+    "sample_rate": int(sr),
+    "duration": float(duration),
+    "segments": segments
+}
+
+Path("results").mkdir(parents=True, exist_ok=True)
+json_path = Path("results/segments.json")
+with json_path.open("w", encoding="utf-8") as f:
+    json.dump(out, f, ensure_ascii=False, indent=2)
+
+print(f"✅ JSON guardado en {json_path.resolve()}")
+
+
+
+
+
+#-----------------
+import matplotlib.pyplot as plt
+import librosa, librosa.display
+
+def plot_mel_with_segments(y, sr, segments, shade=True):
+    fig, ax = plt.subplots(figsize=(14, 4))
+    S = librosa.feature.melspectrogram(y=y, sr=sr, n_mels=128, fmax=min(8000, sr/2))
+    Sdb = librosa.power_to_db(S, ref=np.max)
+    img = librosa.display.specshow(Sdb, sr=sr, x_axis='time', y_axis='mel', ax=ax)
+
+    # Colores por etiqueta (estables)
+    import matplotlib.cm as cm
+    import matplotlib.colors as mcolors
+    labels_unique = sorted({s["label"] for s in segments})
+    cmap = cm.get_cmap("tab20", max(1, len(labels_unique)))
+    color_of = {lab: cmap(i) for i, lab in enumerate(labels_unique)}
+
+    for seg in segments:
+        c = color_of.get(seg["label"])
+        if shade:
+            ax.axvspan(seg["start"], seg["end"], alpha=0.15, color=c, linewidth=0)
+        # líneas de inicio/fin
+        ax.axvline(seg["start"], linestyle="--", linewidth=1, color=c, alpha=0.8)
+        ax.axvline(seg["end"], linestyle=":", linewidth=0.8, color=c, alpha=0.6)
+
+        # etiqueta arriba del panel
+        t = 0.5 * (seg["start"] + seg["end"])
+        y_top = ax.get_ylim()[1]
+        ax.text(t, y_top * 0.97, seg["label"], ha="center", va="top", fontsize=9,
+                bbox=dict(boxstyle="round,pad=0.2", alpha=0.25, facecolor="white"))
+
+    cbar = plt.colorbar(img, ax=ax, format="%+2.0f dB")
+    ax.set_title("Mel-espectrograma + segmentos")
+    plt.tight_layout()
+    plt.show()
+
+# Llama a la función:
+plot_mel_with_segments(y, sr, segments, shade=True)
